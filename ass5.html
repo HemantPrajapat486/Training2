@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="ass5.css">
+</head>
+<body>
+  <!-- NAVBAR -->
+<header>
+  <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <!-- navbar logo -->
+    <a class="navbar-brand" href="#"><img src="bmw-logo.jpeg" alt="Logo"></a>
+
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#"></a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Categories
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">SUV</a></li>
+            <li><a class="dropdown-item" href="#">Sedan</a></li>
+            <!-- <li><hr class="dropdown-divider"></li> -->
+            <li><a class="dropdown-item" href="#">Coupe</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active">Electric</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link">Contact Us</a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+  </nav>
+</header>
+
+  <!-- HERO SECTION -->
+<section> 
+  <div id="carouselExampleCaptions" class="carousel slide">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="3" aria-label="Slide 4"></button>
+      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="4" aria-label="Slide 5"></button>
+      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="5" aria-label="Slide 6"></button>
+      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="6" aria-label="Slide 7"></button>
+    
+    </div>
+    <div class="carousel-inner">
+
+      <div class="carousel-item active">
+        <img src="slide1.jpg" class="d-block w-100" alt="...">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>First slide label</h5>
+          <p>Some representative placeholder content for the first slide.</p>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <img src="bmw.jpg" class="d-block w-100" alt="...">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>Second slide label</h5>
+          <p>Some representative placeholder content for the second slide.</p>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <img src="rearseats.webp" class="d-block w-100" alt="...">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>Third slide label</h5>
+          <p>Some representative placeholder content for the third slide.</p>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <img src="frontrowseats.webp" class="d-block w-100" alt="...">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>Third slide label</h5>
+          <p>Some representative placeholder content for the third slide.</p>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <img src="slide5.jpg" class="d-block w-100" alt="...">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>Third slide label</h5>
+          <p>Some representative placeholder content for the third slide.</p>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <img src="slide6.jpg" class="d-block w-100" alt="...">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>Third slide label</h5>
+          <p>Some representative placeholder content for the third slide.</p>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <img src="slide7.jpg" class="d-block w-100" alt="...">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>Third slide label</h5>
+          <p>Some representative placeholder content for the third slide.</p>
+        </div>
+      </div>
+
+    </div>
+
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+</section>  
+
+<!-- CARD SECTION -->
+<section class="card-section">
+  <div class="card" style="width: 28rem;">
+    <img src="1.avif" class="card-img-top" alt="...">
+    <div class="card-body">
+      <h5 class="card-title">BMW M3 Competition</h5>
+      <p class="card-text">High-performance sports sedan with a twin-turbo inline-6 engine.</p>
+      <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#myModal1">More</button>
+    </div>
+  </div>
+
+  <div class="card" style="width: 28rem;">
+    <img src="2.jpg" class="card-img-top" alt="...">
+    <div class="card-body">
+      <h5 class="card-title">BMW M5</h5>
+      <p class="card-text">Flagship luxury performance sedan with a plug-in hybrid V8.</p>
+      <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#myModal2">More</button>
+    </div>
+  </div>
+
+  <div class="card" style="width: 28rem;">
+    <img src="3.jpg" class="card-img-top" alt="...">
+    <div class="card-body">
+      <h5 class="card-title">BMW X5</h5>
+      <p class="card-text">Premium midsize luxury SUV for families and long trips.</p>
+      <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#myModal3">More</button>
+    </div>
+  </div>
+
+  <div class="card" style="width: 28rem;">
+    <img src="4.webp" class="card-img-top" alt="...">
+    <div class="card-body">
+      <h5 class="card-title">BMW i4 M50</h5>
+      <p class="card-text">Fully electric sports sedan with impressive acceleration.</p>
+      <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#myModal4">More</button>
+    </div>
+  </div>
+
+  <div class="card" style="width: 28rem;">
+    <img src="555.jpg" class="card-img-top" alt="...">
+    <div class="card-body">
+      <h5 class="card-title">BMW X7</h5>
+      <p class="card-text">BMW's largest luxury SUV with three-row seating.</p>
+      <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#myModal5">More</button>
+    </div>
+  </div>
+
+  <div class="card" style="width: 28rem;">
+    <img src="6.webp" class="card-img-top" alt="...">
+    <div class="card-body">
+      <h5 class="card-title">BMW Z4 M40i</h5>
+      <p class="card-text">Two-seat convertible sports car designed for open-top driving enjoyment.</p>
+      <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#myModal6">More</button>
+    </div>
+  </div>
+</section>
+
+<!-- MODAL -->
+<section>
+
+  <div class="modal fade" id="myModal5">
+
+    <div class="modal-dialog">
+
+        <div class="modal-content">
+
+            <!-- Header -->
+            <div class="modal-header">
+                <button type="button"
+                        class="btn-close"
+                        data-bs-dismiss="modal">
+                </button>
+                <img src="555.jpg" alt="">
+                <h5 class="modal-title">BMW X7</h5>
+
+                
+            </div>
+
+            <!-- Body -->
+            <div class="modal-body">
+              <p>The BMW X7 is BMW's flagship, full-size three-row luxury SUV. Known for its immense road presence, state-of-the-art tech, and sharp driving dynamics, it bridges the gap between massive premium utility and the driving engagement BMW is famous for.</p>
+              <h5>Engine & Performance</h5>
+              <p>xDrive40i (Petrol): 3.0L twin-scroll turbo engine making 380 hp (381 PS), achieving 0–100 km/h in 5.8 seconds.</p>
+              <p>xDrive40d (Diesel): 3.0L turbo engine generating 340 hp and an effortless 700 Nm of torque, making it highly popular for effortless highway cruising.</p>
+              <p>M60i (High-Performance): 4.4L TwinPower Turbo V8 pushing a massive 523 hp.</p>
+            </div>
+
+            <!-- Footer -->
+            <div class="modal-footer">
+
+                <button class="btn btn-secondary"
+                        data-bs-dismiss="modal">
+                    Close
+                </button>
+
+                <button class="btn btn-primary">
+                    Save
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+  </div>
+
+  <div class="modal fade" id="myModal2">
+
+    <div class="modal-dialog">
+
+        <div class="modal-content">
+
+            <!-- Header -->
+            <div class="modal-header">
+                <button type="button"
+                        class="btn-close"
+                        data-bs-dismiss="modal">
+                </button>
+                <img src="2.jpg" alt="">
+                <h5 class="modal-title">BMW M5</h5>
+
+                
+            </div>
+
+            <!-- Body -->
+            <div class="modal-body">
+              <p>The BMW M5 is a legendary, high-performance executive super-sedan developed by BMW’s motorsport division, BMW M GmbH. Currently in its seventh generation (G90), the vehicle has evolved into a plug-in hybrid that seamlessly pairs supercar performance with everyday luxury and short-range pure electric driving. In India, the all-new BMW M5 is priced at ₹2.05 Crore to ₹2.08 Crore (ex-showroom), with on-road prices reaching up to ₹2.56 Crore depending on the city.</p>
+              <h5>Key Specifications & Performance</h5>
+              <p>Powertrain: 4.4-litre TwinPower Turbo V8 engine combined with an advanced electric motor.</p>
+              <p>Maximum Power: 717 bhp (535 kW) of combined system power.</p>
+              <p>Peak Torque: An astronomical 1,000 Nm.</p>
+              <p>Acceleration: Blasts from 0 to 100 km/h in just 3.5 seconds.</p>
+              <p>Top Speed: Maxes out at 305 km/h with the optional M Driver’s Package.</p>
+              <p>Electric Range: Offers approximately 67 km of silent, fully electric city commuting.</p>
+            </div>
+
+            <!-- Footer -->
+            <div class="modal-footer">
+
+                <button class="btn btn-secondary"
+                        data-bs-dismiss="modal">
+                    Close
+                </button>
+
+                <button class="btn btn-primary">
+                    Save
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+  </div>
+
+  <div class="modal fade" id="myModal3">
+
+    <div class="modal-dialog">
+
+        <div class="modal-content">
+
+            <!-- Header -->
+            <div class="modal-header">
+                <button type="button"
+                        class="btn-close"
+                        data-bs-dismiss="modal">
+                </button>
+                <img src="3.jpg" alt="">
+                <h5 class="modal-title">BMW X5</h5>
+
+                
+            </div>
+
+            <!-- Body -->
+            <div class="modal-body">
+              <p>The BMW X5 is a luxury mid-size Sports Activity Vehicle (SAV) available in India with an ex-showroom price ranging from ₹93.70 Lakh to ₹1.11 Crore. It is locally assembled at the BMW Group Plant Chennai and is sold as a premium 5-seater SUV.</p>
+              <h5>Current Variants & Pricing</h5>
+              <p>xDrive40i xLine (Petrol): ₹93.70 Lakh</p>
+              <p>xDrive30d xLine (Diesel): ₹95.50 Lakh</p>
+              <p>xDrive40i M Sport Pro (Petrol): ₹1.09 Crore</p>
+              <p>xDrive30d M Sport Pro (Diesel): ₹1.11 Crore</p>
+            </div>
+
+            <!-- Footer -->
+            <div class="modal-footer">
+
+                <button class="btn btn-secondary"
+                        data-bs-dismiss="modal">
+                    Close
+                </button>
+
+                <button class="btn btn-primary">
+                    Save
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+  </div>
+
+  <div class="modal fade" id="myModal6">
+
+    <div class="modal-dialog">
+
+        <div class="modal-content">
+
+            <!-- Header -->
+            <div class="modal-header">
+                <button type="button"
+                        class="btn-close"
+                        data-bs-dismiss="modal">
+                </button>
+                <img src="6.webp" alt="">
+                <h5 class="modal-title">BMW </h5>
+
+                
+            </div>
+
+            <!-- Body -->
+            <div class="modal-body">
+              <p>The BMW Z4 M40i is the high-performance flagship variant of BMW’s iconic two-seat convertible soft-top roadster. It balances the luxurious open-top cruising comfort of a grand tourer with the highly responsive, agile handling dynamics of a precision sports car. In India, it starts at an ex-showroom price of ₹90.50 Lakh, going up to ₹95.20 Lakh for special enthusiast variants.</p>
+              <h5>Engine and Performance</h5>  
+              <p>Legendary Engine: Driven by a 3.0-litre TwinPower Turbo inline-six engine (B58).</p>
+              <p>Power Outputs: Generates 340 hp and a massive 500 Nm of torque.</p>
+              <p>Acceleration: Blasts from 0 to 100 km/h in just 4.5 seconds with an electronically capped top speed of 250 km/h.</p>
+              <p>The Pure Impulse Edition: Enthusiasts can opt for the 6-speed manual gearbox variant (₹95.20 Lakh), featuring a three-pedal setup and staggered 19-inch front / 20-inch rear M light-alloy wheels.</p>
+              <p>Standard Automatic: The default setup utilizes a lightning-fast 8-speed Steptronic Sport automatic transmission with integrated launch control.</p>
+            </div>
+
+            <!-- Footer -->
+            <div class="modal-footer">
+
+                <button class="btn btn-secondary"
+                        data-bs-dismiss="modal">
+                    Close
+                </button>
+
+                <button class="btn btn-primary">
+                    Save
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+  </div>
+
+  <div class="modal fade" id="myModal1">
+
+    <div class="modal-dialog">
+
+        <div class="modal-content">
+
+            <!-- Header -->
+            <div class="modal-header">
+                <button type="button"
+                        class="btn-close"
+                        data-bs-dismiss="modal">
+                </button>
+                
+                <img src="1.avif" alt="">
+                <h5 class="modal-title">BMW i4 M50</h5>
+
+                
+            </div>
+
+            <!-- Body -->
+            <div class="modal-body">
+              <p>The BMW M3 Competition is a high-performance variant of the legendary sports sedan, blending track-ready dynamics with everyday luxury. Powered by a twin-turbo inline-6 engine, it accelerates from 0 to 100 km/h in a blistering 3.5 seconds.</p>
+              <h5>Engine & Performance</h5>
+              <p>S58 Powerplant: Features a 3.0-litre BMW M TwinPower Turbo inline-6 engine.</p>
+              <p>Horsepower Options: Delivers 503 hp in standard rear-wheel drive or an upgraded 523 hp with the M xDrive model.</p>
+              <p>Torque Output: Produces 479 lb-ft of torque for immediate, aggressive acceleration.</p>
+              <p>Blistering 0-60 MPH: Achieves 0-60 mph in just 3.0 to 3.4 seconds depending on the xDrive setup.</p>
+              <p>Transmission: Utilizes an 8-speed M Steptronic Sport automatic transmission with Drivelogic.</p>
+            </div>
+
+            <!-- Footer -->
+            <div class="modal-footer">
+                        data-bs-dismiss="modal">
+                    Close
+                </button>
+                
+
+                <button class="btn btn-primary">
+                    Save
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+  </div>
+
+  <div class="modal fade" id="myModal4">
+
+    <div class="modal-dialog">
+
+        <div class="modal-content">
+
+            <!-- Header -->
+            <div class="modal-header">
+                <button type="button"
+                        class="btn-close"
+                        data-bs-dismiss="modal">
+                </button>
+                <img src="6.webp" alt="">
+                <h5 class="modal-title">BMW i4 M50</h5>
+
+                
+            </div>
+
+            <!-- Body -->
+            <div class="modal-body">
+              <p>The BMW i4 M50 is a high-performance, all-electric luxury Gran Coupe that serves as the first purely electric performance car developed by BMW M GmbH. It seamlessly blends the classic, premium driving dynamics of an internal combustion engine (ICE) 4 Series with the blistering instant acceleration of a modern electric vehicle.</p>
+              <h5>Key Specifications & Performance</h5>
+              <p>Powertrain: Dual permanent-magnet electric motors providing xDrive all-wheel drive.</p>
+              <p>Acceleration: Sweeps from 0 to 60 mph in just 3.7 seconds (0–100 km/h in 3.9 seconds).</p>              
+              <p>Battery & Range: Features an 83.9 kWh gross (81.5 kWh net) battery pack. It delivers an EPA-estimated range of roughly 227 to 267 miles (416–520 km under WLTP) depending on wheel configurations.</p>
+              <p>Charging: Supports DC fast charging up to 205 kW, replenishing the battery from 10% to 80% in approximately 30 minutes.</p>
+            </div>
+
+            <!-- Footer -->
+            <div class="modal-footer">
+
+                <button class="btn btn-secondary"
+                        data-bs-dismiss="modal">
+                    Close
+                </button>
+
+                <button class="btn btn-primary">
+                    Save
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT US -->
+<section>
+  <div class="contact-us">
+    Contact Us
+  </div>
+</section>
+
+<!-- FORM -->
+<section>
+  <div class="contact-section">
+    <div class="form-section">
+      <div class="mb-3">
+        <label for="exampleFormControlInput1" class="form-label">Username</label>
+        <input type="text" class="form-control" id="exampleFormControlInput1" placeholder="john" required>
+      </div>
+      <div class="mb-3">
+        <label for="exampleFormControlInput1" class="form-label">Email address</label>
+        <input type="email" class="form-control" id="exampleFormControlInput1" placeholder="name@example.com" required>
+      </div>
+      <div class="mb-3">
+        <label for="exampleFormControlInput1" class="form-label">Phone Number</label>
+        <input type="tel" class="form-control" id="exampleFormControlInput1" placeholder="9876543210" required>
+      </div>
+      <div class="mb-3">
+        <label for="exampleFormControlInput1" class="form-label">PinCode</label>
+        <input type="number" class="form-control" id="exampleFormControlInput1" placeholder="342020" required>
+      </div>
+      <!-- <div class="mb-3">
+        <label for="exampleFormControlTextarea1" class="form-label" id="contact-msg">Write Your Message</label>
+        <textarea class="form-control" id="exampleFormControlTextarea1" rows="6" id="contact-msg" style="display: block;"></textarea>
+      </div>
+      <button type="button" class="btn btn-primary" style="width:200px" disabled>Submit</button> -->
+    </div>
+
+    <div class="btn-msg">
+      <div class="mb-3">
+          <label for="exampleFormControlTextarea1" class="form-label" class="contact-msg">Write Your Message</label>
+          <textarea class="form-control" id="exampleFormControlTextarea1" rows="6" id="contact-msg" style="display: block;"></textarea>
+      </div>
+      <button type="button" class="btn btn-primary contact-msg" style="width:200px" disabled>Submit</button>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<section>
+  <div class="footer-container">
+    <div>
+        <h4>Assistance & Services</h4>
+        <p>Book a Service Appointment</p>
+        <p>MY BMW App</p>
+        <p>Remote Software Upgrades</p>
+    </div>
+
+    <div>
+        <h4>Models </h4>
+        <p>BMW X series</p>
+        <p>BMW 7 series</p>
+        <p>BMW 5 series</p>
+        <p>BMW 3 series</p>
+    </div>
+
+    <div>
+        <h4>Choose & Buy </h4>
+        <p>Build your Own</p>
+        <p>New Cars Search</p>
+        <p>BMW Financial Services</p>
+    </div>
+
+    <div>
+        <h4>Experience BMW </h4>
+        <p>About Us</p>
+        <p>BMW careers</p>
+        <p>BMW Group</p>
+        <p>Privacy Policy</p>
+    </div>
+            
+  </div>
+</section>
+
+</body>
+</html>

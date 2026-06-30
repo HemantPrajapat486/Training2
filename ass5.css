@@ -1,0 +1,138 @@
+.navbar{
+    width:100%;
+    position: fixed;
+    z-index: 1000;
+}
+
+.navbar img{
+    height:60px;
+    width:auto;
+    margin-left:30px;
+    margin-right:20px;
+}
+
+.nav-item a:hover{
+    cursor: pointer;
+}
+
+/* .carousel{
+    margin-top:20px;
+} */
+.card-section{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content:space-around;
+    margin:30px;
+    gap:15px;
+}
+
+.card-body p{
+    height:48px;
+}
+
+.btn-primary{
+    width:100px;
+    color:white;
+    background-color: rgb(164, 73, 73);
+}
+
+.btn-primary:hover{
+    background-color: rgb(78, 17, 17);
+    box-shadow: 2px 2px 5px rgb(151, 47, 47);
+}
+
+.modal-header{
+    display: flex;
+    flex-direction: column;
+}
+
+.card img{
+    height:300px;
+}
+.modal-header img{
+    margin-bottom:10px;
+    align-items: center;
+    width:490px;
+    height:auto;
+}
+
+.modal-body{
+    padding:10px;
+}
+
+/* .carousel-item img{
+    height:120vh;
+    object-fit:contain;
+    margin-top:100px;
+    
+} */
+
+.contact-section{
+    /* display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items:center;
+    flex: auto;
+    flex-wrap: wrap; */
+    background-color: rgb(224, 219, 228);
+    padding:15px 250px;
+}
+
+.form-section{
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    gap:20px;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+.contact-us{
+    height:10vh;
+    width:100%;
+    text-align: center;
+    line-height: 2;
+    font-size:40px;
+    /* margin-top:20px; */
+    background-color: rgb(232, 223, 223);
+    /* padding:10px; */
+}
+
+.btn-msg{
+    display:flex;
+    flex-direction: column;
+}
+
+.contact-msg{
+    display:block;
+    width:100%;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  height: 40vh;
+  background-color: #f6ecec;
+  padding:10px 20px;
+  /* color: white; */
+}
+
+.footer-container h4{
+    padding: 10px;
+    font-size: 20px;
+}
+
+.footer-container p{
+    padding: 10px;
+    font-size: 15px;
+}
+
+textarea{
+    width:100%;
+}
